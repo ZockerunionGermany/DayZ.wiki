@@ -3,9 +3,14 @@
 ![banner](https://user-images.githubusercontent.com/75909839/101994152-602ecf80-3cc0-11eb-9a68-9c168bb85ee2.png)
 
 
-Welcome to the Zockerunion Dayz-Expansion-Server wiki!
+## Willkommen zu unserem Dayz-Expansion-Server wiki
 
-Content coming soon
+Inhalt kommt noch
+
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+
+Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
+
 
 ***
 * [Server-Info](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Server-Infos)
