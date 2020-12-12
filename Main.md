@@ -3,7 +3,7 @@
 ![banner](https://user-images.githubusercontent.com/75909839/101994152-602ecf80-3cc0-11eb-9a68-9c168bb85ee2.png)
 
 
-## Willkommen zu unserem Dayz-Expansion-Server wiki
+## Willkommen zu unserem Dayz-Expansion-Server Wiki
 
 Inhalt kommt noch
 
