@@ -5,6 +5,5 @@ Welcome to the Zockerunion Dayz-Expansion-Server wiki!
 Content coming soon
 
 ***
-[Crafting](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Crafting)
-***
-[Waffen](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Weapon-Guide)
+* [Crafting](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Crafting)
+* [Waffen](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Weapon-Guide)
