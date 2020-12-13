@@ -15,6 +15,7 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 * [Server-Info](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Server-Infos)
 * [Server-Regeln](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Regeln)
+* [Trader](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Trader)
 * [Crafting](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Crafting)
 * [Waffen](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Waffen-Guide)
 * [Mods](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Mods)
