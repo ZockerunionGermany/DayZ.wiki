@@ -1,1 +1,1 @@
-Footer - Content coming soon
+Copyright ©2020 Zockerunion Germany - Multiplayer Community
