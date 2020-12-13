@@ -11,7 +11,7 @@
 * Admins: Immer aktiv
 * BaseRaid: Erlaubt
 * Banking: Ja
-* Trader: Main und BlackMarket (2 insg.)
+* Trader: Main und BlackMarket
 
 > Konzept: Anfänger freundlich, PVP, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Coole Fahrzeuge, Trader
 
