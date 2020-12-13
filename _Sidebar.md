@@ -21,7 +21,7 @@
 * IP: 91.210.224.2:46724
 * Slots: 30
 * Sprache: DE | EN (folgt)
-* Map: Expansion
+* Map: Chenarus
 * Mods: Keine
 * Regeln: Kein festes Regelwerk
 * Restarts: Alle 6h
