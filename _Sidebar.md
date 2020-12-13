@@ -27,6 +27,7 @@
 * Mods: Keine
 * Regeln: Kein festes Regelwerk
 * Restarts: Alle 6h
+* Events: Keine
 * Admins: Immer aktiv
 
 > Konzept: Anfänger freundlich, PVP, Back to Basics, Keine Mods, Keine Regeln, Survival
