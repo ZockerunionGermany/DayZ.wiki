@@ -39,3 +39,5 @@
 * Discord: https://discord.gg/8eFJhvt
 * Donation: [click here](https://c-area.host-unlimited.de/checkout/donation/21bb22c6-4f50-4f00-8d2c-370fc7797289)
 * Youtube: [ProzessorWelten - Anton](https://www.youtube.com/channel/UC74Yh4ZteIizIoOXg6bJwSw)
+
+> Wir hoffen, euch durch unser Serveangebot ein gut ausgeglichenes Spielerlebnis zu garantieren. Wir schätzen unsere gute Community, geringe Fluktation von Spielern. Unser Motto: Freund im Discord, evtl. Feind im Spiel. Have Fun, Play hard, play fair
