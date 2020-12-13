@@ -11,8 +11,8 @@ Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod 
 
 Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
 
-
 ***
+
 * [Server-Info](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Server-Infos)
 * [Crafting](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Crafting)
 * [Waffen](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Waffen-Guide)
