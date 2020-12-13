@@ -25,7 +25,7 @@
 * Banking: Ja
 * Trader: Main und BlackMarket
 
-> Konzept: Anfänger freundlich, PVP, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Coole Fahrzeuge, Trader
+> **Konzept:** Anfänger freundlich, PVP, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Coole Fahrzeuge, Trader
 
 ***
 
@@ -42,5 +42,5 @@
 * Events: Keine
 * Admins: Immer aktiv
 
-> Konzept: Anfänger freundlich, PVP, Back to Basics, Keine Mods, Keine Regeln, Survival
+> **Konzept:** Anfänger freundlich, PVP, Back to Basics, Keine Mods, Keine Regeln, Survival
 
