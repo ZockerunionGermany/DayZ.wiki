@@ -12,7 +12,7 @@
 * BaseRaid: Erlaubt
 * Banking: Ja
 * Trader: Main und BlackMarket (2 insg.)
-* Konzept: Anfänger freundlich, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker
+* Konzept: Anfänger freundlich, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Gute Fahrzeuge
 
 ***
 
