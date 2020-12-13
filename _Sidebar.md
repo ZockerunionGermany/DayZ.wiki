@@ -5,6 +5,7 @@
 * Slots: 30
 * Sprache: DE | EN (folgt)
 * Map: Expansion - ChenarusGloom
+* Mods: [Mod Auflistung](https://c-area.host-unlimited.de/checkout/donation/21bb22c6-4f50-4f00-8d2c-370fc7797289)
 * Restarts: Alle 6h
 * Events: Monatlich
 * Admins: Immer aktiv
@@ -20,7 +21,7 @@
 * Name: Zockerunion Germany Vanilla [NoMods, MoreLoot]
 * IP: 91.210.224.2:46724
 * Slots: 30
-* Sprache: DE | EN (folgt)
+* Sprache: DE | EN 
 * Map: Chenarus
 * Mods: Keine
 * Regeln: Kein festes Regelwerk
