@@ -12,7 +12,7 @@
 * BaseRaid: Erlaubt
 * Banking: Ja
 * Trader: Main und BlackMarket (2 insg.)
-* Allgemein: Anfänger freundlich
+* Konzept: Anfänger freundlich, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker
 
 ***
 
@@ -27,7 +27,7 @@
 * Regeln: Kein festes Regelwerk
 * Restarts: Alle 6h
 * Admins: Immer aktiv
-* Allgemein: Anfänger freundlich
+* Konmzept: Anfänger freundlich, Back to Basics, Keine Mods, Vanilla pur
 
 ***
 
