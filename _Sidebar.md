@@ -4,7 +4,7 @@
 * Donation: [click here](https://c-area.host-unlimited.de/checkout/donation/21bb22c6-4f50-4f00-8d2c-370fc7797289)
 * Youtube: [ProzessorWelten - Anton](https://www.youtube.com/channel/UC74Yh4ZteIizIoOXg6bJwSw)
 
-> Wir hoffen, durch unser Serverangebot ein gut ausgeglichenes Spielerlebnis zu garantieren. Es wurden bewusst Server mit max. 30 Slots ins Leben gerufen, um den Bezug zu den Spielern nicht zu verlieren. Wir schätzen unsere gute Community und die geringe Fluktation von Spielern.
+> Wir hoffen, durch unser Serverangebot ein gut ausgeglichenes Spielerlebnis zu garantieren. Es wurden bewusst Server mit max. 30 Slots ins Leben gerufen, um den Bezug zu den Spielern nicht zu verlieren. Wir schätzen unsere gute Community und die geringe Fluktation.
 
 **Unser Motto:** Freund im Discord, Feind oder Freund im Spiel. Have Fun, play hard, play fair
 
