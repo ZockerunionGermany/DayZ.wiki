@@ -12,7 +12,8 @@
 * BaseRaid: Erlaubt
 * Banking: Ja
 * Trader: Main und BlackMarket (2 insg.)
-* Konzept: Anfänger freundlich, PVP, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Gute Fahrzeuge
+
+> Konzept: Anfänger freundlich, PVP, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Gute Fahrzeuge
 
 ***
 
@@ -27,7 +28,8 @@
 * Regeln: Kein festes Regelwerk
 * Restarts: Alle 6h
 * Admins: Immer aktiv
-* Konzept: Anfänger freundlich, PVP, Back to Basics, Keine Mods, Keine Regeln, Survival
+
+> Konzept: Anfänger freundlich, PVP, Back to Basics, Keine Mods, Keine Regeln, Survival
 
 ***
 
