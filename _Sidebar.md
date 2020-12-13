@@ -13,7 +13,7 @@
 * Banking: Ja
 * Trader: Main und BlackMarket (2 insg.)
 
-> Konzept: Anfänger freundlich, PVP, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Gute Fahrzeuge
+> Konzept: Anfänger freundlich, PVP, Ausgewählte und getestete Mods, Gesundes Balancing - Loot und MoneyMaker, Coole Fahrzeuge, Trader
 
 ***
 
