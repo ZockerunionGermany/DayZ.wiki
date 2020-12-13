@@ -27,7 +27,7 @@
 * Regeln: Kein festes Regelwerk
 * Restarts: Alle 6h
 * Admins: Immer aktiv
-* Konmzept: Anfänger freundlich, Back to Basics, Keine Mods, Vanilla pur
+* Konmzept: Anfänger freundlich, Back to Basics, Keine Mods, Survival
 
 ***
 
