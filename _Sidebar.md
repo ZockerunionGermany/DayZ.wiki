@@ -5,7 +5,7 @@
 * Slots: 30
 * Sprache: DE | EN (folgt)
 * Map: Expansion - ChenarusGloom
-* Mods: [Mod Auflistung](https://c-area.host-unlimited.de/checkout/donation/21bb22c6-4f50-4f00-8d2c-370fc7797289)
+* Mods: [Mod Auflistung](https://github.com/ZockerunionGermany/Dayz-Expansion-Server/wiki/Mods)
 * Restarts: Alle 6h
 * Events: Monatlich
 * Admins: Immer aktiv
