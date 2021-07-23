@@ -1,16 +1,8 @@
 ![banner](https://user-images.githubusercontent.com/75909839/101994152-602ecf80-3cc0-11eb-9a68-9c168bb85ee2.png)
 
-## Vanilla Weapons
+## Visiere
 
-Alles Über Vanilla Weapons, bzw. Übersicht
-
-## Teddy Weapons Pack
-
-Alles Über Vanilla Weapons, bzw. Übersicht
-
-## WP Bla Bla Bla haste nicht gesehen Pack
-
-Table placed here:
+Passende Visiere für Vanilla Waffen und Teddy`s Weapon Pack
 
 | Weapons\|Visiere | Baraka | Kampf | RNV | Kobra | Optic Reddot | Redcross | Pu-Ziel | Acog | ATOG | Trjicon Acog | PSO-1 (1.1) | P1-87-L | LongRangeOptic| Leupold | OldRifleOptic | Jagdzielfernrohr | Optic Camouflage | Optic Snowy | Optic Steyr | Optic FG42 | NCSTAR | Vlife | G3A3 | BlackDragon |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
