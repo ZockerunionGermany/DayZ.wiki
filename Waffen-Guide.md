@@ -12,8 +12,8 @@ Alles Über Vanilla Weapons, bzw. Übersicht
 
 Table placed here:
 
-|   | Second Header | Second Header |
-| ------------- | ------------- | ------------- |
+|   | 1 Header | 2 Header | 3 Header | 4 Header | 5 Header | 6 Header | 7 Headwer | 8 Header | 9 Header | 10 Header |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | ------------- |
 | Content Cell  | Content Cell  | text          | 
 | Content Cell  | Content Cell  |
  
