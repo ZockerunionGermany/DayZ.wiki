@@ -12,27 +12,11 @@ Alles Über Vanilla Weapons, bzw. Übersicht
 
 Table placed here:
 
-           | Scope A  | Scope B  | Scope C
------------|----------|----------|--------
-Waffe A       x             -         -
-Waffe B       X             x         x
-Waffe C       x             x         -
-
-           | Schalli A  | Scope B  | Scope C
------------|----------|----------|--------
-Waffe A       x             -         -
-Waffe B       X             x         x
-Waffe C       x             x         -
-
-
-           | Attachment A  | Scope B  | Scope C
------------|----------|----------|--------
-Waffe A       x             -         -
-Waffe B       X             x         x
-Waffe C       x             x         -
-
-
-
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+ 
 Alles darüber
 
 
