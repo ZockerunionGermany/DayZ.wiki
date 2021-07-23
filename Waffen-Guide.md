@@ -14,10 +14,20 @@ Table placed here:
 
 | Weapons/Visiere | Baraka | Kampf | RNV | Kobra | Optic Reddot | Redcross | Pu-Ziel | Acog | ATOG | Trjicon Acog | PSO-1 (1.1) | P1-87-L | LongRangeOptic| Leupold | OldRifleOptic | Jagdzielfernrohr | Optic Camouflage | Optic Snowy | Optic Steyr | Optic FG42 | NCSTAR | Vlife | G3A3 | BlackDragon |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Cr-61 Skorpion | | | | | | | | | | | | | | | | | | | | | | | | |
-| Uzi | | | | | | | | | | | | | | | | | | | | | | | | |
-| M24R |x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
-
+|Cr-61 Skorpion| | | | | | | | | | | | | | | | | | | | | | | | |
+|Uzi| | | | | | | | | | | | | | | | | | | | | | | | |
+|M24R|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|SG5-K|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|Auto9| | | | | | | | | | | | | | | | | | | | | | | | |
+|SRGlock|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|SR-2 Veresk|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|SST30|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|Tec9| | | | | | | | | | | | | | | | | | | | | | | | |
+|MPX|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|MP5-Silenced|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|PP19 Vityaz|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|CZScorpion|x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | |x| |
+|PP19 Bison| | | |x| | | | | | |x|x| |x| | | | | | | | | | |
 
 
 
