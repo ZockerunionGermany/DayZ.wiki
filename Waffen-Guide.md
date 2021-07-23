@@ -14,7 +14,6 @@ Table placed here:
 
 |     | Baraka | Kampf | RNV | Kobra | Optic Reddot | Redcross | Pu-Ziel | Acog | ATOG | Trjicon Acog | PSO-1 (1.1) | P1-87-L | LongRangeOptic| Leupold| OldRifleOptic | Jagdzielfernrohr | Optic Camouflage | Optic Snowy | Optic Steyr | Optic FG42 | NCSTAR | Vlife | G3A3 | BlackDragon |
 |     | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|Cr-61 Skorpion| | x | x | x | | x | x | | x | x | x | | | | x | | | | | x | | | x | |
 
  
 Alles darüber
