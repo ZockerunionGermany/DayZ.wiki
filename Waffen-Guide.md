@@ -12,9 +12,9 @@ Alles Über Vanilla Weapons, bzw. Übersicht
 
 Table placed here:
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+|   | Second Header | Second Header |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | text          | 
 | Content Cell  | Content Cell  |
  
 Alles darüber
