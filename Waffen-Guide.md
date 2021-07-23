@@ -12,9 +12,9 @@ Alles Über Vanilla Weapons, bzw. Übersicht
 
 Table placed here:
 
-|     | 1 Header | 2 Header | 3 Header | 4 Header | 5 Header | 6 Header | 7 Headwer | 8 Header | 9 Header | 10 Header | 11 Header | 12 Header |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Weapon A | x | x |  | x |  | x | x | x | x | x | x | x |
+|     | Baraka | Kampf | RNV | Kobra | Optic Reddot | Redcross | Pu-Ziel | Acog | Trjicon Acog | PSO-1 (1.1) | P1-87-L | LongRangeOptic| Leupold| OldRifleOptic | Jagdzielfernrohr | Optic Camouflage | Optic Snowy | Optic Steyr | Optic FG42 | NCSTAR | Vlife | G3A3 | BlackDragon |
+|     | ---| ---| ---| ---| --- | --- | --- | --- | --- | --- | --- | --- | ---| ---| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|Cr-61 Skorpion| |x|x|x| |x|x| |x|x|x| | | |x| | | | | |x| | | |
 
  
 Alles darüber
